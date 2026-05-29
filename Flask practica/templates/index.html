@@ -1,0 +1,11 @@
+{% extends './layout.html' %}
+{% block titulo %} {{ data.titulo }} {% endblock %}
+
+{% block bodym %} 
+<h1>{{ data.bienvenida }}</h1>
+{% for c in data.grupo %}
+<article>{{ c }} </article>
+{% endfor %}
+<h2> esto no estaba antes </h2>
+{% endblock %}
+
